@@ -3,7 +3,7 @@
   "name": "untitled-honor-frame",
   "kind": "honor_frame",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T05:45:40.551673+00:00",
+  "updatedAt": "2026-11-28T07:54:06.345474+00:00",
   "bundleCount": 112,
   "fileCount": 1420,
   "totalBytes": 12008223,
@@ -11368,5 +11368,680 @@
       "width": 380,
       "height": 80
     }
-  ]
+  ],
+  "bundles": [
+    {
+      "bundleName": "honor_frame/event_beginning_cp1",
+      "path": "bundles/honor_frame/event_beginning_cp1",
+      "sha256": "3e69fe81d17a74ec3ebaa5c81eca7feb99a9a244ff25b4553165cee753299837",
+      "size": 19987
+    },
+    {
+      "bundleName": "honor_frame/event_beginning_cp2",
+      "path": "bundles/honor_frame/event_beginning_cp2",
+      "sha256": "37240097727f608376c55a3c93eb6e4750a41122744f445055edaeb909e0a21f",
+      "size": 19971
+    },
+    {
+      "bundleName": "honor_frame/event_beginning_cp3",
+      "path": "bundles/honor_frame/event_beginning_cp3",
+      "sha256": "66018e482dbb54a2c4d448f74f867f1590d77ff937b292fb19448f01e2642883",
+      "size": 19952
+    },
+    {
+      "bundleName": "honor_frame/event_beginning_cp4",
+      "path": "bundles/honor_frame/event_beginning_cp4",
+      "sha256": "7f8f0c9fb7ff29f2dd255f3a9bc5dfb896472dfb7a5cf47e6a3383d6f14e468d",
+      "size": 20200
+    },
+    {
+      "bundleName": "honor_frame/event_beginning_cp5",
+      "path": "bundles/honor_frame/event_beginning_cp5",
+      "sha256": "c6416c7ab162c7bfe1df1f8035e2db6d1d838d713395cf4b0dc56eabbedb8ef6",
+      "size": 19983
+    },
+    {
+      "bundleName": "honor_frame/event_beginning_cp6",
+      "path": "bundles/honor_frame/event_beginning_cp6",
+      "sha256": "d8843308b08429ab9ccea9adb734b8ffa5fa500fa3b4621ca06f8c3f0074393e",
+      "size": 19888
+    },
+    {
+      "bundleName": "honor_frame/event_blooming_cp1",
+      "path": "bundles/honor_frame/event_blooming_cp1",
+      "sha256": "545b8461156bab0c9593265bb5177090788487d2d305e41ba2ce9123e53743ef",
+      "size": 20484
+    },
+    {
+      "bundleName": "honor_frame/event_blooming_cp2",
+      "path": "bundles/honor_frame/event_blooming_cp2",
+      "sha256": "2c4e7299c96fdfdce13f191365de634f1a0bc40625bde5d9cb800d64994a1427",
+      "size": 20400
+    },
+    {
+      "bundleName": "honor_frame/event_blooming_cp3",
+      "path": "bundles/honor_frame/event_blooming_cp3",
+      "sha256": "20d21d0da81cbe259f34ba8b0dddf471ad2fbac6073473c2fcf2b3fb4b85668f",
+      "size": 20982
+    },
+    {
+      "bundleName": "honor_frame/event_blooming_cp4",
+      "path": "bundles/honor_frame/event_blooming_cp4",
+      "sha256": "49d2b0b5b083cb74917751a85cdd3224a55b6ad25175edc6df320e28a140c28e",
+      "size": 19953
+    },
+    {
+      "bundleName": "honor_frame/event_breakdown_cp1",
+      "path": "bundles/honor_frame/event_breakdown_cp1",
+      "sha256": "3b872966ce057a19a0ace02583e8ec96b96d96fa975d5c8ba3ccc8e70c032cd0",
+      "size": 21000
+    },
+    {
+      "bundleName": "honor_frame/event_breakdown_cp2",
+      "path": "bundles/honor_frame/event_breakdown_cp2",
+      "sha256": "8d82be63645d425e02e11d5b936d52f9410b8a9a28f97cfbb02fddd873d6f2d0",
+      "size": 20078
+    },
+    {
+      "bundleName": "honor_frame/event_breakdown_cp3",
+      "path": "bundles/honor_frame/event_breakdown_cp3",
+      "sha256": "a891274ec8db12d94b0a5e78378770e6ecca7a04bfe2528384df9d0278123935",
+      "size": 20160
+    },
+    {
+      "bundleName": "honor_frame/event_breakdown_cp4",
+      "path": "bundles/honor_frame/event_breakdown_cp4",
+      "sha256": "82ef8b5ee835648b9f3804b646764bd39441f28f7245f63195a1c1fad0ba6e71",
+      "size": 20063
+    },
+    {
+      "bundleName": "honor_frame/event_nightsky_cp1",
+      "path": "bundles/honor_frame/event_nightsky_cp1",
+      "sha256": "21cef9f093930afe7383d4f5a45beb93725a85d8f03ba38494a8d7dea5033f7f",
+      "size": 20995
+    },
+    {
+      "bundleName": "honor_frame/event_nightsky_cp2",
+      "path": "bundles/honor_frame/event_nightsky_cp2",
+      "sha256": "69c5f0e37b339e80e1286f0bd61dadfd7a4793c9700b4c6b4bb3970558de60a6",
+      "size": 20253
+    },
+    {
+      "bundleName": "honor_frame/event_nightsky_cp3",
+      "path": "bundles/honor_frame/event_nightsky_cp3",
+      "sha256": "a430d288f99b77a081ae98c30fa1817251badd8bf5a8689ba395b207ad305808",
+      "size": 20092
+    },
+    {
+      "bundleName": "honor_frame/event_nightsky_cp4",
+      "path": "bundles/honor_frame/event_nightsky_cp4",
+      "sha256": "1a907b6cf0037d006dbef5d2031dd50063c7b2196640fbb46889e9ae316da36c",
+      "size": 20162
+    },
+    {
+      "bundleName": "honor_frame/event_underwater_cp1",
+      "path": "bundles/honor_frame/event_underwater_cp1",
+      "sha256": "e12ea876926b4390254f522da53b48487ad345c6ebeb1f31b710db67cc576297",
+      "size": 20544
+    },
+    {
+      "bundleName": "honor_frame/event_underwater_cp2",
+      "path": "bundles/honor_frame/event_underwater_cp2",
+      "sha256": "e620c974dc490bf616bfda51bdbcab9a88737c25422fb49886faf7cb40f48b26",
+      "size": 20511
+    },
+    {
+      "bundleName": "honor_frame/event_underwater_cp3",
+      "path": "bundles/honor_frame/event_underwater_cp3",
+      "sha256": "2c342a90b290ad321c8b1f31a878708fcf674802927f970a7e560eec32a7b52e",
+      "size": 21366
+    },
+    {
+      "bundleName": "honor_frame/event_underwater_cp4",
+      "path": "bundles/honor_frame/event_underwater_cp4",
+      "sha256": "4ec54aa746c56ad68a6f1fbc79804a231ae0356bdb933d1c821c642ea6a4e2e1",
+      "size": 20040
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_idol_cp1",
+      "path": "bundles/honor_frame/event_wl_2nd_idol_cp1",
+      "sha256": "50f32907ff0fc3badf43b6acb36b04f66967597654426f7f028feee88a5a8315",
+      "size": 21037
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_idol_cp2",
+      "path": "bundles/honor_frame/event_wl_2nd_idol_cp2",
+      "sha256": "7bd6016996cd00715c2c3b5963c8bd935e85093367c3989b549fc657c490c703",
+      "size": 20113
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_idol_cp3",
+      "path": "bundles/honor_frame/event_wl_2nd_idol_cp3",
+      "sha256": "f7ea7e2a1958d485e069bbe01296915948dffe00ab8855a2c6c1c50980ccd6cf",
+      "size": 20034
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_idol_cp4",
+      "path": "bundles/honor_frame/event_wl_2nd_idol_cp4",
+      "sha256": "82e48da84c0a9ae5825d0b5674a3ac604c2519295e6e85c626ff6e4f1dad5c15",
+      "size": 20310
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_lightsound_cp1",
+      "path": "bundles/honor_frame/event_wl_2nd_lightsound_cp1",
+      "sha256": "3571d54eb6872b080ceef1a2d713bfdc344b3dd8d8fcbedcf213e212aaa6ce14",
+      "size": 20805
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_lightsound_cp2",
+      "path": "bundles/honor_frame/event_wl_2nd_lightsound_cp2",
+      "sha256": "826bed6b4ac02f94435bbd235bdf2fe20a9a8c7a2b2d890172acce7d12468174",
+      "size": 20644
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_lightsound_cp3",
+      "path": "bundles/honor_frame/event_wl_2nd_lightsound_cp3",
+      "sha256": "e7403fb261c671b7b61023be303d51812dac56a1c081793eb1bced52845cacbe",
+      "size": 20951
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_lightsound_cp4",
+      "path": "bundles/honor_frame/event_wl_2nd_lightsound_cp4",
+      "sha256": "e2291a681f2d340c4134d6cf2286b0ea869fb6bdeee126468bb40d513176c5dd",
+      "size": 20644
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_piapro_cp1",
+      "path": "bundles/honor_frame/event_wl_2nd_piapro_cp1",
+      "sha256": "4d706a09d719f70cd1c1e1cc71bdd70ab5a552b97211481a1dc214555434097e",
+      "size": 32395
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_piapro_cp2",
+      "path": "bundles/honor_frame/event_wl_2nd_piapro_cp2",
+      "sha256": "4aabb0c9129f8610557bec59d5f312f24fbfa70d044196ed996da2e43f114a06",
+      "size": 35246
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_piapro_cp3",
+      "path": "bundles/honor_frame/event_wl_2nd_piapro_cp3",
+      "sha256": "ee45240f4b58efa4c43647358feb506fcc6db792827e25fc89791c2c89e7ba5e",
+      "size": 36111
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_piapro_cp4",
+      "path": "bundles/honor_frame/event_wl_2nd_piapro_cp4",
+      "sha256": "9167aa8dcd2b9149934f5e900bcfc2bbc20be47e512c81699eec05435010bc34",
+      "size": 34235
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_piapro_cp5",
+      "path": "bundles/honor_frame/event_wl_2nd_piapro_cp5",
+      "sha256": "5f7c67e641795d7b6f980441394db401174880c90f7964369561d8a95dadf95f",
+      "size": 33553
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_piapro_cp6",
+      "path": "bundles/honor_frame/event_wl_2nd_piapro_cp6",
+      "sha256": "05439c96a927a3a84da76e27c50d303db05f041dc9d844ddc7969b9a4f2eb8d5",
+      "size": 34658
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_schoolrefusal_cp1",
+      "path": "bundles/honor_frame/event_wl_2nd_schoolrefusal_cp1",
+      "sha256": "39d7cd4ce8008963d0eeea68cc41d48507e49bb4018b040991481809d743b45d",
+      "size": 21352
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_schoolrefusal_cp2",
+      "path": "bundles/honor_frame/event_wl_2nd_schoolrefusal_cp2",
+      "sha256": "a8c7825a3e871c6b82f427f0ca595d19582dd493eddfa6de7193a60e2715bff5",
+      "size": 21371
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_schoolrefusal_cp3",
+      "path": "bundles/honor_frame/event_wl_2nd_schoolrefusal_cp3",
+      "sha256": "cbcad03e85f3b01460f620bfe8283476fd83518e44df89f167c4a59b50f7a3a1",
+      "size": 20385
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_schoolrefusal_cp4",
+      "path": "bundles/honor_frame/event_wl_2nd_schoolrefusal_cp4",
+      "sha256": "85b164e2147f13680b2b6719a39dd06c5d75fefa6bd24d8b38b890cbcb48c550",
+      "size": 22137
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_street_cp1",
+      "path": "bundles/honor_frame/event_wl_2nd_street_cp1",
+      "sha256": "9286263382ecde9f768a41931f915b75a902d3f0bbcc31dbcf7ab02aaba18a34",
+      "size": 20366
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_street_cp2",
+      "path": "bundles/honor_frame/event_wl_2nd_street_cp2",
+      "sha256": "5092a7460d227cf4ca83b5dff8f78589ac23401d8e24c3bcc43a932ae8e98ff5",
+      "size": 20396
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_street_cp3",
+      "path": "bundles/honor_frame/event_wl_2nd_street_cp3",
+      "sha256": "346a8760bc7fcb4da33e391f4712c5d1651af31d3590d25544b9de011a0049c3",
+      "size": 21919
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_street_cp4",
+      "path": "bundles/honor_frame/event_wl_2nd_street_cp4",
+      "sha256": "27ff887ee066f72045e8e906c2f4720c417d4113d85c5ed273f0e5f95d5b94a9",
+      "size": 21376
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_themepark_cp1",
+      "path": "bundles/honor_frame/event_wl_2nd_themepark_cp1",
+      "sha256": "06a52ca1b44e5c36aa913b55317f11ed7cbcb2a71f8554002331abb130e721dc",
+      "size": 20636
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_themepark_cp2",
+      "path": "bundles/honor_frame/event_wl_2nd_themepark_cp2",
+      "sha256": "5f37bf8c680c3589cec9ee86bbc1fedbb445988fc71fc10c4c42893e45798b66",
+      "size": 20572
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_themepark_cp3",
+      "path": "bundles/honor_frame/event_wl_2nd_themepark_cp3",
+      "sha256": "2cec0bb0d650f1d57931f678d694415316096630c6f6ae2730fb5c8934e86146",
+      "size": 21871
+    },
+    {
+      "bundleName": "honor_frame/event_wl_2nd_themepark_cp4",
+      "path": "bundles/honor_frame/event_wl_2nd_themepark_cp4",
+      "sha256": "796a4934268a63c8a025879e8032fbac38da94c3c4418867d45bcbc4073633af",
+      "size": 20643
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part1_cp1",
+      "path": "bundles/honor_frame/event_wl_3rd_part1_cp1",
+      "sha256": "f3a21f3cc73dfbcc88d6ecf6f5bebeff404c65bc5611f79e39ef10786c2c2d5b",
+      "size": 21000
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part1_cp2",
+      "path": "bundles/honor_frame/event_wl_3rd_part1_cp2",
+      "sha256": "849ce8e2839caa57e5223cb3de18d5bf95ecaa0a917f1ad2df9be59a4270c4f9",
+      "size": 20575
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part1_cp3",
+      "path": "bundles/honor_frame/event_wl_3rd_part1_cp3",
+      "sha256": "7a3c62cb3c973f8c541ba189277f9f1d4424f60bc08f7a74a819e43d39350429",
+      "size": 20946
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part1_cp4",
+      "path": "bundles/honor_frame/event_wl_3rd_part1_cp4",
+      "sha256": "e30e801afed7f62cd7703f8ef49ddfcf50fb008870bfbfb5831c2edf8074ef97",
+      "size": 20397
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part1_cp5",
+      "path": "bundles/honor_frame/event_wl_3rd_part1_cp5",
+      "sha256": "28b79940a23226bc46e2f1c7543adc6b7cdade7620d7c4cbcf1c63e956c9829a",
+      "size": 20601
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part2_cp1",
+      "path": "bundles/honor_frame/event_wl_3rd_part2_cp1",
+      "sha256": "cb5ab733875d536569f008342f3a1f4f574074e129f8996127b1331fb25118a6",
+      "size": 20704
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part2_cp2",
+      "path": "bundles/honor_frame/event_wl_3rd_part2_cp2",
+      "sha256": "a3402209e13fa05e1c8914e5c65624c512ff8db1704958dfc3f5f0d0c45a8559",
+      "size": 20455
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part2_cp3",
+      "path": "bundles/honor_frame/event_wl_3rd_part2_cp3",
+      "sha256": "3d9bde5a3b9ab0b550642205d25fb29d4ed5b91733610f0def1fcc1f676aac14",
+      "size": 20661
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part2_cp4",
+      "path": "bundles/honor_frame/event_wl_3rd_part2_cp4",
+      "sha256": "216f72be8b30f6e55dbfa4addd16440cf23be46198b931e736da303362e85bec",
+      "size": 20508
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part2_cp5",
+      "path": "bundles/honor_frame/event_wl_3rd_part2_cp5",
+      "sha256": "e7826d462e5d19fbae366f9b90ae65431ae5eafccd3be9ff5110328f32a63ba1",
+      "size": 20475
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part2_cp6",
+      "path": "bundles/honor_frame/event_wl_3rd_part2_cp6",
+      "sha256": "7b72acfd2a301f5698f887ae9fc06354241fd1d158a44a0aa560baa1954a6d4f",
+      "size": 20622
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part3_cp1",
+      "path": "bundles/honor_frame/event_wl_3rd_part3_cp1",
+      "sha256": "252ed5021e430b9ba37286d7453be2306216c8921ec1e3b28183afe366ebf0da",
+      "size": 21749
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part3_cp2",
+      "path": "bundles/honor_frame/event_wl_3rd_part3_cp2",
+      "sha256": "8acad46e11de91c0e6fea4d8dfd350e1ba6d14ca069fe561579b0eab8e2143ae",
+      "size": 21913
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part3_cp3",
+      "path": "bundles/honor_frame/event_wl_3rd_part3_cp3",
+      "sha256": "8f0c36f4ecdf5e74dcc6042a8c8b6ad3d38ae29ed085cfa5ac2cec08199d997e",
+      "size": 20983
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part3_cp4",
+      "path": "bundles/honor_frame/event_wl_3rd_part3_cp4",
+      "sha256": "79381757b6adf1e1270f2e5d075df7c895e15b4946e7680b3e96d68fd53f53a1",
+      "size": 20665
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part3_cp5",
+      "path": "bundles/honor_frame/event_wl_3rd_part3_cp5",
+      "sha256": "274d74e0f2bb7345e71d16a42d8178a899a6d7e1ecb4d1e186e8e649dfb170af",
+      "size": 20697
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part4_cp1",
+      "path": "bundles/honor_frame/event_wl_3rd_part4_cp1",
+      "sha256": "9f56809aeb1385daa4dd78540047038460899d368513dd5aab8f6c6e95513ccf",
+      "size": 20874
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part4_cp2",
+      "path": "bundles/honor_frame/event_wl_3rd_part4_cp2",
+      "sha256": "313fb653dfd106039b51b672e29137633edc123ff688ac44d9893c9dc9a703d6",
+      "size": 20693
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part4_cp3",
+      "path": "bundles/honor_frame/event_wl_3rd_part4_cp3",
+      "sha256": "ffa3d99f8b88b0ccfddf79f69e7eb2cbd03b07620ec73f821739fd02e24dc026",
+      "size": 20619
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part4_cp4",
+      "path": "bundles/honor_frame/event_wl_3rd_part4_cp4",
+      "sha256": "2562ef430e2d4d9e84cf895c174dbcfa634b9045f99519feef96d5bf938aa662",
+      "size": 20357
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part4_cp5",
+      "path": "bundles/honor_frame/event_wl_3rd_part4_cp5",
+      "sha256": "411ee9f42c2e5a00dfaa7950962bbd421abddf7ab3768b414e3730ed43745969",
+      "size": 20877
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part5_cp1",
+      "path": "bundles/honor_frame/event_wl_3rd_part5_cp1",
+      "sha256": "f7ca9d84f6fcb16c618229f3cd22199f6117f81160a004d00cf93083364153a3",
+      "size": 20383
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part5_cp2",
+      "path": "bundles/honor_frame/event_wl_3rd_part5_cp2",
+      "sha256": "dee40b3dcf7fa31446ef7301747dc3e4340035615d4fe4c573abb06b47a6aa1a",
+      "size": 20688
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part5_cp3",
+      "path": "bundles/honor_frame/event_wl_3rd_part5_cp3",
+      "sha256": "d1b108e04f1718f02e5b8b0d32cda042a013e49ed85932a390bff1338fcc8b5b",
+      "size": 20662
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part5_cp4",
+      "path": "bundles/honor_frame/event_wl_3rd_part5_cp4",
+      "sha256": "3eecd9fb9badde183c884fa99e7a866dbdd1a9520aa1746149582a60bf05a21d",
+      "size": 20721
+    },
+    {
+      "bundleName": "honor_frame/event_wl_3rd_part5_cp5",
+      "path": "bundles/honor_frame/event_wl_3rd_part5_cp5",
+      "sha256": "460d138bad3b83f0c92788aaad8361c45ec9923504774056d68cd24ec85990fa",
+      "size": 20919
+    },
+    {
+      "bundleName": "honor_frame/event_yosoro_cp1",
+      "path": "bundles/honor_frame/event_yosoro_cp1",
+      "sha256": "916234425183ca72e78940b83a58d5a455dde90fbbaabe867065e7d0e9e044ac",
+      "size": 22143
+    },
+    {
+      "bundleName": "honor_frame/event_yosoro_cp2",
+      "path": "bundles/honor_frame/event_yosoro_cp2",
+      "sha256": "32264e0dfa0786d7fb6636a6acca45a2e65c0162c48214a40937e8dc03dd7480",
+      "size": 23164
+    },
+    {
+      "bundleName": "honor_frame/event_yosoro_cp3",
+      "path": "bundles/honor_frame/event_yosoro_cp3",
+      "sha256": "c878269bc68da64325eac701798493d369fc03ab1fc2f632ad12d95e9fc60de8",
+      "size": 22483
+    },
+    {
+      "bundleName": "honor_frame/event_yosoro_cp4",
+      "path": "bundles/honor_frame/event_yosoro_cp4",
+      "sha256": "0265b8fed80ce6e4e45c1e0f1c4837f80c56072ba2e2903a88f845437ae962aa",
+      "size": 22141
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_01",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_01",
+      "sha256": "1fca3c68cec674caa0353434e320e6f78eade492342b7a151023789fcf3d1662",
+      "size": 33574
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_02",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_02",
+      "sha256": "9299037baa990e906a203ba7e92db1ef5aaa78360195ee73ae1393e221fc9979",
+      "size": 33390
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_03",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_03",
+      "sha256": "e5cf077a05b26b4209748832bda3f5d6d06708458d1b6c52ca0ea015eb7fcd1d",
+      "size": 37657
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_04",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_04",
+      "sha256": "6956f2d1f77d145864d808387a7d7e5f2c637f74c94f83dc35177fa9afd1cd4a",
+      "size": 37461
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_05",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_05",
+      "sha256": "aa7fc18fddcc2a89bf3c5aa75ecc5d2c948ad9bc416763b6af03cd0a7a2bacee",
+      "size": 36896
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_06",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_06",
+      "sha256": "2fa421771bddab5676549126fddbb80c17d6dff09aaa998c71b0a4e997a64cf4",
+      "size": 32915
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_07",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_07",
+      "sha256": "812d38bb9f13c1a58ae7b8e907d57b1cc748c65a509b5570189158c6988a4e61",
+      "size": 35958
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_08",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_08",
+      "sha256": "10e809bcf682f2b5aa90e10ff7ee496fe07fba9ba50e09d2044bda7c2cd12af1",
+      "size": 37213
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_09",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_09",
+      "sha256": "e3cb1d0cc580f6f61522ca97d70ccdae002e958238ed055c23e805872fc443b5",
+      "size": 39799
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_10",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_10",
+      "sha256": "5f585f491b1c420dbe883f7f9e7a56568766da564b042f08e43d372c8c664118",
+      "size": 37390
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_11",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_11",
+      "sha256": "6a07aabe2330d2ed84c4e3df788e2f715826efe65a204c7c7b8bb4f10032b8b5",
+      "size": 36178
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_12",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_12",
+      "sha256": "03b56c558ce0c20208bc2d6912f062c444c262a7523c8120ab75642b0c849011",
+      "size": 38576
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_13",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_13",
+      "sha256": "801c98181a318317cc73f9d429a09133b52b998d88590eab9d92bc1ad265b8b9",
+      "size": 39395
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_14",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_14",
+      "sha256": "847e8b227c8d5009deedf272e49be4c3de74801df92ce6fbf7f62f868ba9983f",
+      "size": 35135
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_15",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_15",
+      "sha256": "dcd9b3a80d33a0c5220249e8527cce57dd193db3300a08e4557c90cf68b4d934",
+      "size": 34217
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_16",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_16",
+      "sha256": "25c984695b8757e9073aa67a5a94a26d31c5a282bcb19c772c6169422aaa45ac",
+      "size": 35738
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_17",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_17",
+      "sha256": "dff14e3838489abee18c51fdf7e28593f34e598d0e9416d8cb00c21f3b100b0a",
+      "size": 32915
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_18",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_18",
+      "sha256": "43d900ad00e0c18cad4d58c60824b2f173235f495f6f8850988511404fdd05bc",
+      "size": 38190
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_19",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_19",
+      "sha256": "3b790c8579d4480f52a509f81ffc419c5617fbfe952bd24cf1e5ac0fdde96425",
+      "size": 34614
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_20",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_20",
+      "sha256": "bfd82640356ab86547f4cae8db2b74476d679cfa7104e993162337592ff088f9",
+      "size": 37228
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_21",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_21",
+      "sha256": "065a213d2316fe3f848454a59b48d2a41eaa0c274a190c79df8ffffb9405ffd4",
+      "size": 34213
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_22",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_22",
+      "sha256": "6e01f2cd3201c7d2fa901058da8640942794186289295273212e474af37d516e",
+      "size": 34418
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_23",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_23",
+      "sha256": "e0bd3dcf9a1213f98a0eac618db59afc040107f5c5f4c5eef552618b05582095",
+      "size": 39308
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_24",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_24",
+      "sha256": "148e1be70d5bd4d63726d4514b975a8174495bea4401fdec157618ea1fe69f32",
+      "size": 38157
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_25",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_25",
+      "sha256": "0f75deb5cd74df2633157d1a0cd819c440141bcdadff83c8f425a4a8fc311c10",
+      "size": 36116
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_01_26",
+      "path": "bundles/honor_frame/honor_frame_birthday_01_26",
+      "sha256": "15bc07f2a7404ca1c83a49a699021ad1fca729593fa44a9ad630a18a953974e7",
+      "size": 35631
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_02_03",
+      "path": "bundles/honor_frame/honor_frame_birthday_02_03",
+      "sha256": "78a04e195ae8a240b04b9788a6c9ee9d12ea767bbd1d27b68a0d0ef2759570c0",
+      "size": 40148
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_02_06",
+      "path": "bundles/honor_frame/honor_frame_birthday_02_06",
+      "sha256": "517a767db57fb5038c8c28856b0138d67b19a018a8ce474d06a4e674c6bfe9b4",
+      "size": 39762
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_02_11",
+      "path": "bundles/honor_frame/honor_frame_birthday_02_11",
+      "sha256": "112f37122b8833c93ca9b8cd1aca695a96ff67687e55f84dec0f9e40d9f81ee3",
+      "size": 34605
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_birthday_02_25",
+      "path": "bundles/honor_frame/honor_frame_birthday_02_25",
+      "sha256": "8ac426b50673b895687fa46f65b4e73352eabb494309f12aba8a8c45cd1d403b",
+      "size": 33393
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_event_memories_lon",
+      "path": "bundles/honor_frame/honor_frame_event_memories_lon",
+      "sha256": "b471c7ed295bf2032eef8b0e9031922f6dd0d443fb3ee2a79f6d2de2de786dd0",
+      "size": 20036
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_event_memories_mmj",
+      "path": "bundles/honor_frame/honor_frame_event_memories_mmj",
+      "sha256": "c2955c34861ec41575ecfb4e751b3912db57756d6cc7d3d94061259257ee4748",
+      "size": 20028
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_event_memories_vbs",
+      "path": "bundles/honor_frame/honor_frame_event_memories_vbs",
+      "sha256": "d54d6649d131b97b8c3506fcbbd53243cfaf733a7e74a41eef19c1e1e9a1a448",
+      "size": 19969
+    },
+    {
+      "bundleName": "honor_frame/honor_frame_event_memories_wds",
+      "path": "bundles/honor_frame/honor_frame_event_memories_wds",
+      "sha256": "52b0a59917d67cce384b8708263801e3873fff491648628282316364ad9562a7",
+      "size": 21004
+    }
+  ],
+  "bundleBytes": 2871726
 }
