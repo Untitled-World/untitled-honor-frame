@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-honor-frame",
+  "kind": "honor_frame",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-honor-frame/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-honor-frame/",
+  "status": "ready"
+}
